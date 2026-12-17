@@ -1,11 +1,10 @@
-// Wklej tu konfigurację z Firebase Console → Project settings → Your apps → Web app (SDK setup → Config).
+// Konfiguracja z Firebase Console → Project settings → Your apps → Web app.
 // Te wartości są publiczne z założenia – dostęp chronią reguły z pliku firestore.rules.
-// Dopóki apiKey jest pusty, strona działa w trybie demo (dane tylko w przeglądarce).
 window.FIREBASE_CONFIG = {
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: ""
+  apiKey: "AIzaSyCWrOTDaNblNqi--fvUiwzjf7oczZdLUwU",
+  authDomain: "planer-wyjazdow-8aa5d.firebaseapp.com",
+  projectId: "planer-wyjazdow-8aa5d",
+  storageBucket: "planer-wyjazdow-8aa5d.firebasestorage.app",
+  messagingSenderId: "863497826050",
+  appId: "1:863497826050:web:d774f2bc678d825f039c1b"
 };
